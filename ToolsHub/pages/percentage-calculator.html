@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Calculate a percentage of any number with ToolsHub."
+    />
+    <title>Percentage Calculator - ToolsHub</title>
+    <link rel="stylesheet" href="../css/tool-pages.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+    <script src="../js/percentage-calculator.js" defer></script>
+  </head>
+  <body>
+    <header class="tool-header">
+      <a class="brand" href="../index.html">
+        <img src="../icon.ico" alt="" />
+        <span>ToolsHub</span>
+      </a>
+      <a class="back-link" href="../index.html">All tools</a>
+    </header>
+
+    <main class="tool-main">
+      <section class="tool-card" aria-labelledby="tool-title">
+        <p class="eyebrow">Calculator</p>
+        <h1 id="tool-title">Percentage Calculator</h1>
+        <p class="tool-description">
+          Calculate percentages in three common ways.
+        </p>
+
+        <form id="percentage-form" class="tool-form">
+          <label for="calculation-mode">Calculation</label>
+          <select id="calculation-mode" name="mode">
+            <option value="percent-of">Find a percentage of a number</option>
+            <option value="find-percent">
+              Find what percentage one number is of another
+            </option>
+            <option value="percent-change">Find percentage change</option>
+          </select>
+
+          <label id="first-value-label" for="first-value">
+            Percentage (%)
+          </label>
+          <input
+            id="first-value"
+            name="firstValue"
+            type="number"
+            step="any"
+            placeholder="e.g. 15"
+            required
+          />
+
+          <label id="second-value-label" for="second-value">Number</label>
+          <input
+            id="second-value"
+            name="secondValue"
+            type="number"
+            step="any"
+            placeholder="e.g. 200"
+            required
+          />
+
+          <button type="submit">Calculate</button>
+        </form>
+
+        <p id="percentage-result" class="result" role="status" aria-live="polite">
+          Enter values to see the result.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

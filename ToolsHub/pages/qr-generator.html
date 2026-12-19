@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Generate a QR code from text or a link with ToolsHub."
+    />
+    <title>QR Generator - ToolsHub</title>
+    <link rel="stylesheet" href="../css/tool-pages.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"
+      defer
+    ></script>
+    <script src="../js/qr-generator.js" defer></script>
+  </head>
+  <body>
+    <header class="tool-header">
+      <a class="brand" href="../index.html">
+        <img src="../icon.ico" alt="" />
+        <span>ToolsHub</span>
+      </a>
+      <a class="back-link" href="../index.html">All tools</a>
+    </header>
+
+    <main class="tool-main">
+      <section class="tool-card" aria-labelledby="tool-title">
+        <p class="eyebrow">Generator</p>
+        <h1 id="tool-title">QR Generator</h1>
+        <p class="tool-description">Create a QR code from text or a web link.</p>
+
+        <form id="qr-form" class="tool-form">
+          <label for="qr-content">Text or URL</label>
+          <textarea
+            id="qr-content"
+            name="content"
+            rows="4"
+            placeholder="https://example.com"
+            maxlength="1000"
+            aria-describedby="qr-input-hint qr-character-count"
+            required
+          ></textarea>
+          <p class="input-hint" id="qr-input-hint">
+            Maximum 1,000 characters and 1,000 UTF-8 bytes.
+          </p>
+          <p class="input-hint" id="qr-character-count" aria-live="polite">
+            0 / 1,000 characters · 0 / 1,000 bytes
+          </p>
+          <button type="submit">Generate QR code</button>
+        </form>
+
+        <p id="qr-message" class="result" role="status" aria-live="polite">
+          Your QR code will appear here.
+        </p>
+        <div id="qr-output" class="qr-output" aria-label="Generated QR code"></div>
+        <a
+          id="qr-download"
+          class="download-link"
+          hidden
+          download="toolshub-qr-code.png"
+        >
+          Download QR code
+        </a>
+      </section>
+    </main>
+  </body>
+</html>

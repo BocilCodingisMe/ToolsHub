@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Convert length, weight, volume, and temperature units with ToolsHub."
+    />
+    <title>Unit Converter - ToolsHub</title>
+    <link rel="stylesheet" href="../css/tool-pages.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+    <script src="../js/unit-converter.js" defer></script>
+  </head>
+  <body>
+    <header class="tool-header">
+      <a class="brand" href="../index.html">
+        <img src="../icon.ico" alt="" />
+        <span>ToolsHub</span>
+      </a>
+      <a class="back-link" href="../index.html">All tools</a>
+    </header>
+
+    <main class="tool-main">
+      <section class="tool-card" aria-labelledby="tool-title">
+        <p class="eyebrow">Converter</p>
+        <h1 id="tool-title">Unit Converter</h1>
+        <p class="tool-description">
+          Convert length, weight, volume, and temperature.
+        </p>
+
+        <form id="converter-form" class="tool-form">
+          <label for="unit-category">Category</label>
+          <select id="unit-category" name="category">
+            <option value="length">Length</option>
+            <option value="weight">Weight</option>
+            <option value="volume">Volume</option>
+            <option value="temperature">Temperature</option>
+          </select>
+
+          <label for="unit-value">Value</label>
+          <input
+            id="unit-value"
+            name="value"
+            type="number"
+            step="any"
+            placeholder="Enter a value"
+            required
+          />
+
+          <div class="unit-row">
+            <div>
+              <label for="unit-from">From</label>
+              <select id="unit-from" name="from"></select>
+            </div>
+            <div>
+              <label for="unit-to">To</label>
+              <select id="unit-to" name="to"></select>
+            </div>
+          </div>
+
+          <button type="submit">Convert</button>
+        </form>
+
+        <p id="conversion-result" class="result" role="status" aria-live="polite">
+          Enter a value to convert.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

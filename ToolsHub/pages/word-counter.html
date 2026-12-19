@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Count words, characters, sentences, paragraphs, and reading time with ToolsHub."
+    />
+    <title>Word Counter - ToolsHub</title>
+    <link rel="stylesheet" href="../css/tool-pages.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+    <script src="../js/word-counter.js" defer></script>
+  </head>
+  <body>
+    <header class="tool-header">
+      <a class="brand" href="../index.html">
+        <img src="../icon.ico" alt="" />
+        <span>ToolsHub</span>
+      </a>
+      <a class="back-link" href="../index.html">All tools</a>
+    </header>
+
+    <main class="tool-main">
+      <section class="tool-card" aria-labelledby="tool-title">
+        <p class="eyebrow">Text tool</p>
+        <h1 id="tool-title">Word Counter</h1>
+        <p class="tool-description">Type or paste text to count it.</p>
+
+        <label for="text-input">Your text</label>
+        <textarea
+          id="text-input"
+          rows="9"
+          placeholder="Start typing or paste your text here..."
+          aria-describedby="word-counter-hint"
+        ></textarea>
+        <p class="input-hint" id="word-counter-hint">
+          Reading time is estimated at 200 words per minute.
+        </p>
+
+        <div class="count-grid" aria-live="polite">
+          <p><strong id="word-count">0</strong><span>Words</span></p>
+          <p><strong id="character-count">0</strong><span>Characters</span></p>
+          <p>
+            <strong id="character-no-spaces-count">0</strong>
+            <span>Characters without spaces</span>
+          </p>
+          <p><strong id="line-count">0</strong><span>Lines</span></p>
+          <p><strong id="sentence-count">0</strong><span>Sentences</span></p>
+          <p><strong id="paragraph-count">0</strong><span>Paragraphs</span></p>
+          <p>
+            <strong id="reading-time">0 min</strong>
+            <span>Estimated reading time</span>
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover free online tools for calculations, text counting, unit conversion, and QR code generation."
+    />
+    <title>ToolsHub</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <script src="js/tool-search.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <img src="icon.ico" class="header-ico" alt="ToolsHub" />
+      <h1>ToolsHub</h1>
+    </header>
+    <main>
+      <section class="main" aria-labelledby="intro-title">
+        <h2 id="intro-title">Everything you need, in one place.</h2>
+        <p>Simple, free, useful online tools for everyone.</p>
+        <form class="search-box" id="tool-search" role="search">
+          <input
+            type="search"
+            name="q"
+            id="search-input"
+            placeholder="Search tools"
+            aria-label="Search tools"
+            aria-controls="tools-list"
+          />
+          <button type="submit" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          </button>
+          <button
+            class="clear-search"
+            id="clear-search"
+            type="button"
+            aria-label="Clear search"
+            hidden
+          >
+            Clear
+          </button>
+        </form>
+      </section>
+      <section aria-labelledby="popular-tools-title">
+        <h2 class="h2-header" id="popular-tools-title">Popular tools</h2>
+        <p
+          class="search-status"
+          id="search-status"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></p>
+        <div class="tools-category" id="tools-list">
+          <div class="card">
+            <h2>
+              <i
+                class="fa-solid fa-calculator"
+                style="color: hsl(221, 83%, 53%)"
+                aria-hidden="true"
+              ></i>
+            </h2>
+            <h2>Percentage Calculator</h2>
+            <p>Calculate percentages</p>
+            <a
+              class="card-link"
+              href="pages/percentage-calculator.html"
+              aria-label="Open Percentage Calculator"
+            >
+              Open tool
+              <i
+                class="fa-solid fa-arrow-up-right-from-square"
+                aria-hidden="true"
+              ></i>
+            </a>
+          </div>
+          <div class="card">
+            <h2>
+              <i
+                class="fa-solid fa-file-lines"
+                style="color: hsl(221, 83%, 53%)"
+                aria-hidden="true"
+              ></i>
+            </h2>
+            <h2>Word Counter</h2>
+            <p>Count words and characters</p>
+            <a
+              class="card-link"
+              href="pages/word-counter.html"
+              aria-label="Open Word Counter"
+            >
+              Open tool
+              <i
+                class="fa-solid fa-arrow-up-right-from-square"
+                aria-hidden="true"
+              ></i>
+            </a>
+          </div>
+          <div class="card">
+            <h2>
+              <i
+                class="fa-solid fa-ruler"
+                style="color: hsl(221, 83%, 53%)"
+                aria-hidden="true"
+              ></i>
+            </h2>
+            <h2>Unit Converter</h2>
+            <p>Convert different units</p>
+            <a
+              class="card-link"
+              href="pages/unit-converter.html"
+              aria-label="Open Unit Converter"
+            >
+              Open tool
+              <i
+                class="fa-solid fa-arrow-up-right-from-square"
+                aria-hidden="true"
+              ></i>
+            </a>
+          </div>
+          <div class="card">
+            <h2>
+              <i
+                class="fa-solid fa-qrcode"
+                style="color: hsl(221, 83%, 53%)"
+                aria-hidden="true"
+              ></i>
+            </h2>
+            <h2>QR Generator</h2>
+            <p>Create QR codes</p>
+            <a
+              class="card-link"
+              href="pages/qr-generator.html"
+              aria-label="Open QR Generator"
+            >
+              Open tool
+              <i
+                class="fa-solid fa-arrow-up-right-from-square"
+                aria-hidden="true"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="reason">
+      <h2>Why ToolsHub?</h2>
+      <div class="reason-container">
+        <div class="reason-card">
+          <h2><i class="fa-solid fa-thumbs-up"></i></h2>
+          <h3>Easy to use</h3>
+          <p> Intuitive tools built for everyone.</p>
+        </div>
+        <div class="reason-card">
+          <h2><i class="fa-solid fa-bolt"></i></h2>
+          <h3>Fast</h3>
+          <p>Optimized for quick, dependable results.</p>
+        </div>
+        <div class="reason-card">
+          <h2><i class="fa-solid fa-unlock"></i></h2>
+          <h3>Free access</h3>
+          <p>Unlimited access to all features.</p>
+        </div>
+        <div class="reason-card">
+          <h2><i class="fa-solid fa-clock-rotate-left"></i></h2>
+          <h3>Fast update</h3>
+          <p>Regularly updated to meet modern standards.</p>
+        </div>
+      </div>
+      <p>More about ToolsHub</p>
+      <nav aria-label="Support pages">
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+        <a href="pages/privacy-policy.html">Privacy Policy</a>
+        <a href="pages/terms-of-service.html">Terms of Service</a>
+      </nav>
+    </footer>
+  </body>
+</html>
